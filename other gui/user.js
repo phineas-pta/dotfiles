@@ -1,14 +1,15 @@
-// firefox config: go to about:support > profile folder
+// firefox config: go to about:support > profile folder or with `about:config`
 
 user_pref("accessibility.force_disabled", 1);
+user_pref("browser.ai.control.linkPreviewKeyPoints", "blocked");
 user_pref("browser.ai.control.pdfjsAltText", "blocked");
 user_pref("browser.ai.control.sidebarChatbot", "blocked");
+user_pref("browser.ai.control.smartTabGroups", "blocked");
 user_pref("browser.cache.jsbc_compression_level", 2);
 user_pref("browser.ml.chat.enabled", false);
 user_pref("browser.ml.chat.page", false);
 user_pref("browser.ml.linkPreview.enabled", false);
 user_pref("browser.search.suggest.enabled.private", true);
-user_pref("browser.settings-redesign.promo.dismissed", true);
 user_pref("browser.startup.preXulSkeletonUI", false);
 user_pref("browser.tabs.dragDrop.createGroup.enabled", false);
 user_pref("browser.tabs.groups.smart.userEnabled", false);
@@ -18,22 +19,10 @@ user_pref("browser.toolbars.bookmarks.visibility", "always");
 user_pref("dom.ipc.processPriorityManager.backgroundUsesEcoQoS", false);
 user_pref("dom.script_loader.bytecode_cache.strategy", -1);
 user_pref("extensions.activeThemeID", "firefox-alpenglow@mozilla.org");
-user_pref("extensions.pictureinpicture.enable_picture_in_picture_overrides", true);
-user_pref("general.smoothScroll", true);
 user_pref("javascript.options.mem.gc_balanced_heap_limits", true);
 user_pref("javascript.options.mem.gc_max_parallel_marking_threads", 8);
-user_pref("javascript.options.spectre.disable_for_isolated_content", true);
-user_pref("javascript.options.spectre.index_masking", false);
-user_pref("javascript.options.spectre.jit_to_cxx_calls", false);
-user_pref("javascript.options.spectre.object_mitigations", false);
-user_pref("javascript.options.spectre.string_mitigations", false);
-user_pref("javascript.options.spectre.value_masking", false);
-user_pref("media.videocontrols.picture-in-picture.enable-when-switching-tabs.enabled", true);
-user_pref("network.dns.disablePrefetch", false);
-user_pref("network.dns.disablePrefetchFromHTTPS", false);
 user_pref("network.IDN_show_punycode", true);
 user_pref("network.predictor.enable-hover-on-ssl", true);
-user_pref("network.prefetch-next", true);
 user_pref("permissions.default.camera", 2);
 user_pref("permissions.default.desktop-notification", 2);
 user_pref("permissions.default.geo", 2);

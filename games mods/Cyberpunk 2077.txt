@@ -1,48 +1,74 @@
 1. tools
 https://www.nexusmods.com/cyberpunk2077/mods/107 (Cyber Engine Tweaks)
-https://www.nexusmods.com/cyberpunk2077/mods/818 (Simple Menu)
 https://www.nexusmods.com/cyberpunk2077/mods/3518 (Native Settings UI)
+https://www.nexusmods.com/cyberpunk2077/mods/818 (Simple Menu)
 https://www.nexusmods.com/cyberpunk2077/mods/11384 (MenuMod)
+https://www.nexusmods.com/cyberpunk2077/mods/33286 (DLSS Frame Gen Unlocked)
 
-việt hoá: https://theredteam.vn/cyberpunk-2077 > https://drive.google.com/file/d/1lHTJGrjsaRV9w9dqBtMtD5weZSCWyJBi/view
+CyberCAT - save editor (may not work properly): can load body type preset
+save files are in: %USERPROFILE%\Saved Games\CD Projekt Red\Cyberpunk 2077
+https://github.com/Amki45/CyberCAT-SimpleGUI/releases
+https://www.nexusmods.com/cyberpunk2077/mods/718
+https://www.nexusmods.com/cyberpunk2077/mods/36532
+
+việt hoá: https://theredteam.vn/cyberpunk-2077 > https://drive.google.com/file/d/1BmOqSoKzeLhg8GL4odfq7iTwSRtycBus/view
 Để xoá Việt Hoá: Vào theo đường dẫn archive/pc/mod và xoá file TheRedTeam.archive là được
 
-mods extracted to:
-- archive\pc\mod
-- bin\x64\plugins\cyber_engine_tweaks\mods
+.archive files go to: archive\pc\mod
+CET mods go to: bin\x64\plugins\cyber_engine_tweaks\mods
 
 2. quality of life
+quickhacks are sorted in reverse order of installation
 https://www.nexusmods.com/cyberpunk2077/mods/5202 (Autoloot)
-https://www.nexusmods.com/cyberpunk2077/mods/8144 (Load Begone)
-https://www.nexusmods.com/cyberpunk2077/mods/3278 (Speed Time Acceleration)
 https://www.nexusmods.com/cyberpunk2077/mods/18382 (Preem Menu)
 https://www.nexusmods.com/cyberpunk2077/mods/18389 (Faster Elevators)
+https://www.nexusmods.com/cyberpunk2077/mods/32079 (Johnny Flashback Skip)
 https://www.nexusmods.com/cyberpunk2077/mods/3016 (Cyber Vehicle Overhaul)
 https://www.nexusmods.com/cyberpunk2077/mods/17937 (Cyber Vehicle Overhaul - DLC Bundle)
+https://www.nexusmods.com/cyberpunk2077/mods/3196 (Weather Probability Rebalance)
+https://www.nexusmods.com/cyberpunk2077/mods/31297 (Road Name Sign Readable Colours)
+https://www.nexusmods.com/cyberpunk2077/mods/28115 (Stashable Militech Mk. 31 HMG) - CET mod
+https://www.nexusmods.com/cyberpunk2077/mods/40282 (Dogtown Airdrop Radar)
+https://www.nexusmods.com/cyberpunk2077/mods/40502 (Quiet Combat)
+https://www.nexusmods.com/cyberpunk2077/mods/7159 (Psycho Crowds and Traffic Improvements)
 
 3. visual
-https://www.nexusmods.com/cyberpunk2077/mods/19258 (Effects Rendering Fix)
-https://www.nexusmods.com/cyberpunk2077/mods/2675 (Immersive First Person v2)
-https://www.nexusmods.com/cyberpunk2077/mods/21208 (3D World Map Explorer)
-https://www.nexusmods.com/cyberpunk2077/mods/14211 (Nova Crowds)
-https://www.nexusmods.com/cyberpunk2077/mods/13090 (Higher TV Quality)
-https://www.nexusmods.com/cyberpunk2077/mods/8105 (Blur Begone)
+https://www.nexusmods.com/cyberpunk2077/mods/31304 (Air Traffic Dupe Fix)
+https://www.nexusmods.com/cyberpunk2077/mods/11351 (No More Menu Backgrounds)
 https://www.nexusmods.com/cyberpunk2077/mods/12700 (Always Best Quality)
-https://www.nexusmods.com/cyberpunk2077/mods/8233 (reFlash 2.0)
-https://www.nexusmods.com/cyberpunk2077/mods/8628 (reGlass 2.0)
-https://www.nexusmods.com/cyberpunk2077/mods/11885 (METRO GLASS)
-https://www.nexusmods.com/cyberpunk2077/mods/3196 (Weather Probability Rebalance)
 https://www.nexusmods.com/cyberpunk2077/mods/22805 (Elite Screens)
-https://www.nexusmods.com/cyberpunk2077/mods/10458 (CET NPC Body Tweaks)
-https://www.nexusmods.com/cyberpunk2077/mods/19500 (Smart Frames Enhanced)
-https://www.nexusmods.com/cyberpunk2077/mods/13372 (Environment Textures Overhaul)
 https://www.nexusmods.com/cyberpunk2077/mods/13014 (Enable Advert Animations)
+https://www.nexusmods.com/cyberpunk2077/mods/19500 (Smart Frames Enhanced)
+https://www.nexusmods.com/cyberpunk2077/mods/25633 (Preem Mirrors)
+https://www.nexusmods.com/cyberpunk2077/mods/14197 (required by above mod)
+
+maybe unecessary
+https://www.nexusmods.com/cyberpunk2077/mods/13372 (Environment Textures Overhaul)
 https://www.nexusmods.com/cyberpunk2077/mods/7652 (HD Reworked Project)
-https://www.nexusmods.com/cyberpunk2077/mods/11003 (Crowd E3 2018 Restored)
 
 4. gooner
+https://www.nexusmods.com/cyberpunk2077/mods/10458 (CET NPC Body Tweaks) - R6 is optional
 https://www.nexusmods.com/cyberpunk2077/mods/8157 (Preem Skin)
-https://www.nexusmods.com/cyberpunk2077/mods/22707 (Hi-Res NPC Body Textures)
 https://www.nexusmods.com/cyberpunk2077/mods/4590 (Hotscenes)
-https://www.nexusmods.com/cyberpunk2077/mods/4626 (Panam Romanced Enhanced)
+https://www.nexusmods.com/cyberpunk2077/mods/4626 (Panam Romanced Enhanced) - PanamPrivacy is optional
 https://www.nexusmods.com/cyberpunk2077/mods/4508 (Judy Romanced Enhanced)
+
+5. CET scripts
+https://1drv.ms/x/s!ArM35g0UkWjvjcVPT-fhFPPCZUfDLw?e=BOxScl
+
+// End Current Quest (execute all in 1 line)
+journalManager = Game.GetJournalManager()
+trackedEntry = journalManager:GetTrackedEntry()
+questEntry = journalManager:GetParentEntry(journalManager:GetParentEntry(trackedEntry))
+questEntryHash = journalManager:GetEntryHash(questEntry)
+journalManager:ChangeEntryStateByHash(questEntryHash, "Succeeded", "Notify")
+
+// Romances
+Game.GetQuestsSystem():SetFactStr("panam_romanceable", 1)
+Game.GetQuestsSystem():SetFactStr("sq027_panam_lover", 1)
+Game.GetQuestsSystem():SetFactStr("judy_romanceable", 1)
+Game.GetQuestsSystem():SetFactStr("sq030_judy_lover", 1)
+Game.GetQuestsSystem():SetFactStr("river_romanceable", 0)
+Game.GetQuestsSystem():SetFactStr("sq029_river_lover", 0)
+Game.GetQuestsSystem():SetFactStr("kerry_romanceable", 0)
+Game.GetQuestsSystem():SetFactStr("sq028_kerry_lover", 0)

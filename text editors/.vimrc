@@ -15,4 +15,6 @@ set smarttab
 set noerrorbells
 set visualbell
 
+au BufReadCmd *.epub call zip#Browse(expand("<amatch>"))
+
 let g:airline_powerline_fonts=1
