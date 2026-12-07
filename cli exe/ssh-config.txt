@@ -15,3 +15,13 @@ Host gitlab.com
 	User git
 	IdentityFile ~/.ssh/my_ssh_key
 	IdentitiesOnly=yes
+Host huggingface.co
+	HostName huggingface.co
+	User git
+	IdentityFile ~/.ssh/my_ssh_key
+	IdentitiesOnly=yes
+Host hf.co
+	HostName hf.co
+	User git
+	IdentityFile ~/.ssh/my_ssh_key
+	IdentitiesOnly=yes

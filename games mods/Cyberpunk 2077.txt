@@ -17,22 +17,29 @@ việt hoá: https://theredteam.vn/cyberpunk-2077 > https://drive.google.com/fil
 .archive files go to: archive\pc\mod
 CET mods go to: bin\x64\plugins\cyber_engine_tweaks\mods
 
-2. quality of life
 quickhacks are sorted in reverse order of installation
+
+add `-skipStartScreen` to desktop shortcut
+
+2. quality of life
+https://www.nexusmods.com/cyberpunk2077/mods/10289 (Skip Intro Logos)
 https://www.nexusmods.com/cyberpunk2077/mods/5202 (Autoloot)
-https://www.nexusmods.com/cyberpunk2077/mods/18382 (Preem Menu)
 https://www.nexusmods.com/cyberpunk2077/mods/18389 (Faster Elevators)
 https://www.nexusmods.com/cyberpunk2077/mods/32079 (Johnny Flashback Skip)
 https://www.nexusmods.com/cyberpunk2077/mods/3016 (Cyber Vehicle Overhaul)
 https://www.nexusmods.com/cyberpunk2077/mods/17937 (Cyber Vehicle Overhaul - DLC Bundle)
 https://www.nexusmods.com/cyberpunk2077/mods/3196 (Weather Probability Rebalance)
-https://www.nexusmods.com/cyberpunk2077/mods/31297 (Road Name Sign Readable Colours)
 https://www.nexusmods.com/cyberpunk2077/mods/28115 (Stashable Militech Mk. 31 HMG) - CET mod
 https://www.nexusmods.com/cyberpunk2077/mods/40282 (Dogtown Airdrop Radar)
 https://www.nexusmods.com/cyberpunk2077/mods/40502 (Quiet Combat)
-https://www.nexusmods.com/cyberpunk2077/mods/7159 (Psycho Crowds and Traffic Improvements)
+https://www.nexusmods.com/cyberpunk2077/mods/9358 (Unlocked Attachments)
+https://www.nexusmods.com/cyberpunk2077/mods/35631 (Dual wield any ranged weapon)
 
 3. visual
+https://www.nexusmods.com/cyberpunk2077/mods/35461 (Visual Effects Fixes)
+https://www.nexusmods.com/cyberpunk2077/mods/31297 (Road Name Sign Readable Colours)
+https://www.nexusmods.com/cyberpunk2077/mods/18382 (Preem Menu)
+https://www.nexusmods.com/cyberpunk2077/mods/7159 (Psycho Crowds and Traffic Improvements)
 https://www.nexusmods.com/cyberpunk2077/mods/31304 (Air Traffic Dupe Fix)
 https://www.nexusmods.com/cyberpunk2077/mods/11351 (No More Menu Backgrounds)
 https://www.nexusmods.com/cyberpunk2077/mods/12700 (Always Best Quality)
@@ -55,6 +62,11 @@ https://www.nexusmods.com/cyberpunk2077/mods/4508 (Judy Romanced Enhanced)
 
 5. CET scripts
 https://1drv.ms/x/s!ArM35g0UkWjvjcVPT-fhFPPCZUfDLw?e=BOxScl
+
+Game.AddToInventory("Items.Preset_HMG_Default")
+Game.AddToInventory("Items.Preset_HMG_Military")
+Game.AddToInventory("Items.Preset_HMG_Neon")
+Game.AddToInventory("Items.Preset_HMG_Pimp")
 
 // End Current Quest (execute all in 1 line)
 journalManager = Game.GetJournalManager()
