@@ -1,19 +1,21 @@
 --[[
 KOReader settings for jailbroken Kindle
-this file goes to /mnt/us/koreader/settings.reader.lua
-remember to make some tweaks to /mnt/us/koreader/data/epub.css
+merge this file with koreader/settings.reader.lua
+remember to make some tweaks to koreader/data/epub.css
 
 launch koreader without kindle framework:
-edit file /mnt/us/documents/KOReader.sh
+edit file documents/KOReader.sh
 add 2 flags: --asap --framework_stop
-icon: /mnt/us/koreader/resources/koreader.png
+
+add fonts to koreader/fonts/
+put ebooks in a folder other than documents/ to prevent kindle from indexing pdf
 ]]
 return {
 	["additional_fallback_fonts"] = false,
 	["auto_save_settings_interval_minutes"] = false,
 	["auto_standby_timeout_seconds"] = -1,
 	["auto_suspend_timeout_seconds"] = -1,
-	["copt_b_page_margin"] = 5,
+	["autoremove_deleted_items_from_history"] = true,
 	["copt_block_rendering_mode"] = 3,
 	["copt_css"] = "./data/epub.css",
 	["copt_embedded_css"] = 1,
@@ -21,31 +23,24 @@ return {
 	["copt_font_base_weight"] = 0,
 	["copt_font_hinting"] = 2,
 	["copt_font_kerning"] = 3,
-	["copt_font_size"] = 24,
-	["copt_h_page_margins"] = {
-		[1] = 5,
-		[2] = 5,
-	},
-	["copt_line_spacing"] = 100,
 	["copt_nightmode_images"] = 1,
 	["copt_rotation_mode"] = 0,
 	["copt_smooth_scaling"] = 1,
 	["copt_status_line"] = 1,
 	["copt_sync_t_b_page_margins"] = 1,
-	["copt_t_page_margin"] = 5,
 	["copt_view_mode"] = 0,
 	["copt_visible_pages"] = 1,
 	["copt_word_expansion"] = 0,
-	["copt_word_spacing"] = {
-		[1] = 95,
-		[2] = 75,
-	},
 	["coverbrowser_initial_default_setup_done"] = true,
+	["cre_adjusted_fallback_font_sizes"] = false,
 	["default_highlight_action"] = "nothing",
 	["device_status_battery_alarm"] = true,
 	["device_status_battery_interval_minutes"] = 60,
 	["device_status_battery_threshold"] = 20,
 	["device_status_battery_threshold_high"] = 95,
+	["device_status_memory_alarm"] = true,
+	["device_status_memory_interval_minutes"] = 60,
+	["device_status_memory_threshold"] = 400,
 	["dimension_units"] = "mm",
 	["dimension_units_append_px"] = true,
 	["disable_lookup_history"] = true,
@@ -53,15 +48,7 @@ return {
 	["duration_format"] = "classic",
 	["end_document_action"] = "nothing",
 	["end_document_auto_mark"] = true,
-	["filemanagermenu_tab_index"] = 5,
-	["folder_shortcuts"] = {
-		["/mnt/us/documents"] = {
-			["providers"] = {
-				["home_dir"] = true,
-			},
-			["time"] = 0000000000,
-		},
-	},
+	["file_ask_to_open"] = true,
 	["footer"] = {
 		["align"] = "center",
 		["all_at_once"] = true,
@@ -124,14 +111,14 @@ return {
 		["toc_markers"] = true,
 		["wifi_status"] = false,
 	},
-	["home_dir"] = "/mnt/us/documents",
+	["hyphenation"] = false,
 	["ignore_hold_corners"] = true,
-	["inertial_scroll"] = false,
 	["keyboard_layouts"] = {
 		[1] = "vi",
 		[2] = "en",
 		[3] = "fr",
 	},
+	["lock_rotation"] = true,
 	["night_mode"] = false,
 	["page_turns_tap_zones"] = "default",
 	["plugins_disabled"] = {
@@ -140,6 +127,7 @@ return {
 		["autodim"] = true,
 		["autoturn"] = true,
 		["autowarmth"] = true,
+		["bookshortcuts"] = true,
 		["calibre"] = true,
 		["cloudstorage"] = true,
 		["docsettingtweak"] = true,
@@ -153,6 +141,7 @@ return {
 		["newsdownloader"] = true,
 		["opds"] = true,
 		["perceptionexpander"] = true,
+		["profiles"] = true,
 		["qrclipboard"] = true,
 		["readtimer"] = true,
 		["texteditor"] = true,
@@ -160,10 +149,11 @@ return {
 		["vocabbuilder"] = true,
 		["wallabag"] = true,
 	},
-	["screensaver_delay"] = "gesture",
-	["screensaver_type"] = "bookstatus",
-	["scroll_method"] = "classic",
+	["refresh_on_chapter_boundaries"] = true,
+	["screensaver_delay"] = "tap",
+	["show_file_in_bold"] = false,
 	["start_with"] = "last",
+	["tap_to_follow_links"] = false,
 	["toc_items_show_chapter_length"] = true,
 	["vocabulary_builder"] = {
 		["enabled"] = false,
